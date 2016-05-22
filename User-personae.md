@@ -235,6 +235,6 @@ The user (or team) could tackle questions about the evolutionary history of tumo
 * Genomic and other bioinformatics data when available.
 # Overview figures 
 
-This figure summarizes some of the major differences between stakeholder groups.
 
-A draft cultural diagram summarizes interactions between the groups.
+* This [figure] (https://raw.githubusercontent.com/wiki/DeepPhe/models/images/personae.png "Personae comparison") summarizes some of the major differences between stakeholder groups.
+* A draft [cultural diagram] (https://raw.githubusercontent.com/wiki/DeepPhe/models/images/cultural.png "Cultural  diagram")summarizes interactions between the groups.
