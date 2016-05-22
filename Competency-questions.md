@@ -25,7 +25,7 @@ Validation of the DeepPhe models requires consideration of the types of question
 ### Examples
 
 * In reviewing a database of breast cancer patients, find those patients who were given chemotherapy within 8 weeks of their death.
-* What changes in genomic activity (i.e. tumor expression or mutation)might be associated with taking tamoxifen (A. Mathew)
+* What changes in genomic activity (i.e. tumor expression or mutation)might be associated with taking tamoxifen 
 Progression-free or overall survival
 * Recurrence
 
@@ -107,7 +107,7 @@ Given two sets of patients similar in key respects, compare certain outcomes bas
 
 ### Examples
 
-* Comparison of whole brain vs. stereotactic radiation in HER2 patients. Which survive longer? Counter-intuitively, whole brain. The resulting hypothesis is that the stereotactic radiation might have been creating micro-metastasses (A. Mathew, MWRI)
+* Comparison of whole brain vs. stereotactic radiation in HER2 patients. Which survive longer? Counter-intuitively, whole brain. The resulting hypothesis is that the stereotactic radiation might have been creating micro-metastasses 
 * What portion of BRCA patients with PALB2 were given PARP inhibitor therapy?
 * Does anything predict response to Eribulin?
 * Number of skin lesions with lobular cancer as opposed to ductal?
