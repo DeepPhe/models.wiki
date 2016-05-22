@@ -27,7 +27,7 @@ We propose to use a card sort task to accomplish this.
 * Script
 * Audio recorder
 
-## Script[edit]
+## Script
 
 ### SESSION 1
 
