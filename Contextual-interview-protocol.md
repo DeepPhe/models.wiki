@@ -68,27 +68,27 @@ Now we’d like you to identify a specific dataset and tasks that fit within the
 
 * Questions to be asked at any point during the interview, including a few that are focused on specific stakeholder groups. (Some answers may become apparent based on respondent comments)
     * Which statistical methods (if any) do you use?
-** Which file formats are used? Which file formats are preferred?
-** What challenges or problems do you experience with storing data?
-** How do you record findings or insights?
-** How do you form hypotheses?
-** Given data that might support a hypothesis, how is other data handled if it is not consistent with the hypothesis?
-** Are there any attempts made to explicitly rule out alternative hypotheses?
-** Which data tools/repositories do you use?
-** How is EHR clinical text managed alongside genomic information and other supporting data?
-** What difficulties do you run into with manipulating phenotype data?
-** When, why, and how do you make use of the research literature to inform understanding?
-** How do you build accurate models of phenotypes, given complexity of clinical text, particularly with respect to temporal ordering?
-** How do you validate these models?
-** How do you represent uncertainty in your models?
-** How do you determine that patients or treatments are “similar” to each other? How confident are you in this determination?
-** Which standardized vocabulary/vocabularies do you use?
-** How do you communicate results to peers? What output formats are needed in your work?
-** What are the challenges you experience with communicating results?
-** How do current tools succeed? How do they fail? What are current tools missing?
-** For Information Brokers: How do you translate between needs of researchers and worlds of NLP and/or basic clinical records?
-** For NLP developers: How do you evaluate success?
-** It seems that you typically XXXXX while working. And that you struggle with XXXXX. Is that accurate?
+    * Which file formats are used? Which file formats are preferred?
+    * What challenges or problems do you experience with storing data?
+    * How do you record findings or insights?
+    * How do you form hypotheses?
+    * Given data that might support a hypothesis, how is other data handled if it is not consistent with the hypothesis?
+    * Are there any attempts made to explicitly rule out alternative hypotheses?
+    * Which data tools/repositories do you use?
+    * How is EHR clinical text managed alongside genomic information and other supporting data?
+    * What difficulties do you run into with manipulating phenotype data?
+    * When, why, and how do you make use of the research literature to inform understanding?
+    * How do you build accurate models of phenotypes, given complexity of clinical text, particularly with respect to temporal ordering?
+    * How do you validate these models?
+    * How do you represent uncertainty in your models?
+    * How do you determine that patients or treatments are “similar” to each other? How confident are you in this determination?
+    * Which standardized vocabulary/vocabularies do you use?
+    * How do you communicate results to peers? What output formats are needed in your work?
+    * What are the challenges you experience with communicating results?
+    * How do current tools succeed? How do they fail? What are current tools missing?
+    * For Information Brokers: How do you translate between needs of researchers and worlds of NLP and/or basic clinical records?
+   * For NLP developers: How do you evaluate success?
+   * It seems that you typically XXXXX while working. And that you struggle with XXXXX. Is that accurate?
 * Note: During the session, the interviewer might be tempted to make suggestions regarding potential designs or improvements to tools and/or workflow. Such suggestions can be useful, but should be presented carefully, so as to avoid any implicit promises.
 
 * Repeat this process for additional tasks as time allows.
