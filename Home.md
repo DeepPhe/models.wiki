@@ -7,8 +7,8 @@ This repository contains information models as developed for the Cancer Deep Phe
 * [[Welcome to DeepPhe]]
 * [[Who We Are]]
 * [[Funding]]
-* [[Publications and Presentations]] which give credit to DeepPhe.
-* [[Qualitative Interviews]] used for product guidance and development.
+* [[Publications and Presentations]]
+* [[Qualitative Interviews]]
 
 # Contact
 
