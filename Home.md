@@ -8,7 +8,7 @@ This repository contains information models as developed for the Cancer Deep Phe
 * [[Who We Are]]
 * [[Funding]]
 * [[Publications and Presentations]]
-* [[Qualitative Interviews]]
+* [[Stakeholder Information]]
 
 # Contact
 
