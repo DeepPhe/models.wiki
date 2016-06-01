@@ -6,6 +6,7 @@ This repository contains information models as developed for the Cancer Deep Phe
 # Contents
 * [[Welcome to DeepPhe]] describing this project and its aims.
 * [[Who We Are]] listing personnel working on this project.
+* [[Funding] describing this project's funding.
 * [[User personae]] describing potential users of DeepPhe information models.
 * [[Contextual interview protocol]] used to interview informants regarding research workflows.
 * [[Information modeling interview protocol]] for discussions with informants regarding specific information needs.
