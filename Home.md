@@ -13,3 +13,6 @@ This repository contains information models as developed for the Cancer Deep Phe
 * [[Information modeling interview protocol]] for discussions with informants regarding specific information needs.
 * [[Competency questions]] used to inform model development.
 
+# Contact
+
+If you need assistance or if you have further questions about the project, feel free to send e-mail to Guergana.Savova@childrens.harvard.edu or to Rebecca Crowley Jacobson at rebeccaj@pitt.edu.
