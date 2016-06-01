@@ -4,6 +4,7 @@
 This repository contains information models as developed for the Cancer Deep Phenotyping project (DeepPhe, R. Jacobson & G. Savova, PIs).  Materials in this wiki providing support material and methods, as supplemental information for the paper _An Information Model for Cancer Phenotypes_ (H. Hochheiser, et al., _to be submitted)_.
 
 # Contents
+* [[Welcome to the Cancer Deep Phenotype Extraction (DeepPhe) project]] describing this project and its aims.
 * [[User personae]] describing potential users of DeepPhe information models.
 * [[Contextual interview protocol]] used to interview informants regarding research workflows.
 * [[Information modeling interview protocol]] for discussions with informants regarding specific information needs.
