@@ -1,4 +1,4 @@
-# For detailed information, see the information linked below.
+# For detailed stakeholder information, see the pages linked below.
 
 ### [[User personae]]: describing potential users of DeepPhe information models.
 
