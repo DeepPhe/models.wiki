@@ -9,6 +9,7 @@ This repository contains information models as developed for the Cancer Deep Phe
 * [[Funding]]
 * [[Publications and Presentations]]
 * [[Stakeholder Information]]
+* [[Licensing]]
 
 # Contact
 
