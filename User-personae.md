@@ -2,6 +2,14 @@
 
 Presented here is a series of stakeholder or user descriptions - referred to here as _personae_, which informed preliminary development of the cancer models.
 
++ [Translational Scientist with “Dry Bench” Bioinformatics skills ](https://github.com/DeepPhe/models/wiki/User-personae#translational-scientist-with-dry-bench-bioinformatics-skills)
++ [Clinical Translational Scientist ](https://github.com/DeepPhe/models/wiki/User-personae#clinical-translational-scientist)
++ [Population Health Scientist/Health Care Outcomes Analyst](https://github.com/DeepPhe/models/wiki/User-personae#population-health-scientisthealth-care-outcomes-analyst)
++ [Information Broker](https://github.com/DeepPhe/models/wiki/User-personae#information-broker)
++ [Informatics Researcher](https://github.com/DeepPhe/models/wiki/User-personae#informatics-researcher)
++ [NLP Developers](https://github.com/DeepPhe/models/wiki/User-personae#nlp-developers)
++ [Domain Specific Application Developers](https://github.com/DeepPhe/models/wiki/User-personae#domain-specific-application-developers)
++ [Integrative Cancer Biologists and Modelers](https://github.com/DeepPhe/models/wiki/User-personae#integrative-cancer-biologists-and-modelers)
 
 # Overview figures 
 
