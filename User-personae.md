@@ -32,6 +32,7 @@ Cancer biologists are unraveling the genomic and molecular changes that drive tu
 * Knowledge and use of statistical software (e.g. SAS, SPSS, RapidMiner, R), but time required to extract and format data is substantial.
 * Routine access to PHI clinical text for work, able to interpret clinical text reports, but in-depth review is too error-prone and time-consuming.
 
+
 ##Clinical Translational Scientist
 
 ### Background
@@ -61,6 +62,7 @@ This class of users is interested in extracting phenotype features from a set of
 * Limited familiarity with DBMS and data management principles
 * Use of statistical software (e.g. SAS, SPSS, RapidMiner, R), but time required to extract and format data is substantial.
 * Routine access to PHI clinical text for work, able to interpret clinical text reports. Most able to interpret complex temporal and other relations in text, but in-depth review is too error-prone and time-consuming.
+
 
 ## Population Health Scientist/Health Care Outcomes Analyst
 
@@ -96,6 +98,7 @@ Cancer care has significant implications in terms of costs of care, effectivenes
 * Some familiarity with DBMS and data management principles
 * knowledge and use of statistical software (e.g. SAS, SPSS, S+, RapidMiner), but time required to extract and format data is substantial.
 * Routine access to PHI clinical text for work, able to interpret clinical text reports, but in-depth review is too error-prone and time-consuming.
+
 
 ## Information Broker
 
@@ -161,6 +164,7 @@ This class is comprised of users who are employed at medical research institutio
 * Wide array of system environments and tools may be used.
 * May not have experience with cTakes or UIMA.
 
+
 ## NLP Developers
 
 ### Background
@@ -185,6 +189,7 @@ This class of users are employed at medical research institutions, educational i
 * GATE, UIMA, various NLP algorithms and libraries.
 * Lack of standardization makes it hard to integrate and use different tools and libraries with each other.
 
+
 ## Domain Specific Application Developers
 
 ### Background
@@ -205,6 +210,7 @@ This class of users are employed at medical research institutions, educational i
 ### Current tools and limitations
 * Wide array of IDEs and libraries may be used.
 * Lack of standardization makes it hard to integrate and use different tools and libraries with each other.
+
 
 ## Integrative Cancer Biologists and Modelers
 
