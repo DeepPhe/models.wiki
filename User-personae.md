@@ -1,6 +1,6 @@
 # Introduction
 
-A series of stakeholder or user descriptions - referred to here as _personae_ informed preliminary development of the cancer models.
+Presented here is a series of stakeholder or user descriptions - referred to here as _personae_, which informed preliminary development of the cancer models.
 
 # Personae
 
