@@ -2,6 +2,23 @@
 
 Presented here is a series of stakeholder or user descriptions - referred to here as _personae_, which informed preliminary development of the cancer models.
 
++ [Translational Scientist with “Dry Bench” Bioinformatics skills ](https://github.com/DeepPhe/models/wiki/User-personae#translational-scientist-with-dry-bench-bioinformatics-skills)
++ [Clinical Translational Scientist ](https://github.com/DeepPhe/models/wiki/User-personae#clinical-translational-scientist)
++ [Population Health Scientist/Health Care Outcomes Analyst](https://github.com/DeepPhe/models/wiki/User-personae#population-health-scientisthealth-care-outcomes-analyst)
++ [Information Broker](https://github.com/DeepPhe/models/wiki/User-personae#information-broker)
++ [Informatics Researcher](https://github.com/DeepPhe/models/wiki/User-personae#informatics-researcher)
++ [NLP Developers](https://github.com/DeepPhe/models/wiki/User-personae#nlp-developers)
++ [Domain Specific Application Developers](https://github.com/DeepPhe/models/wiki/User-personae#domain-specific-application-developers)
++ [Integrative Cancer Biologists and Modelers](https://github.com/DeepPhe/models/wiki/User-personae#integrative-cancer-biologists-and-modelers)
+
+# Overview figures 
+
+
+* This [figure] (https://raw.githubusercontent.com/wiki/DeepPhe/models/images/personae.png "Personae comparison") summarizes some of the major differences between stakeholder groups.
+* A draft [cultural diagram] (https://raw.githubusercontent.com/wiki/DeepPhe/models/images/cultural.png "Cultural  diagram") summarizes interactions between the groups.
+
+
+
 # Personae
 
 ## Translational Scientist with “Dry Bench” Bioinformatics skills
@@ -239,8 +256,3 @@ The user (or team) could tackle questions about the evolutionary history of tumo
 * Detailed disease progression data, including censoring dates
 * Outcomes
 * Genomic and other bioinformatics data when available.
-# Overview figures 
-
-
-* This [figure] (https://raw.githubusercontent.com/wiki/DeepPhe/models/images/personae.png "Personae comparison") summarizes some of the major differences between stakeholder groups.
-* A draft [cultural diagram] (https://raw.githubusercontent.com/wiki/DeepPhe/models/images/cultural.png "Cultural  diagram") summarizes interactions between the groups.
