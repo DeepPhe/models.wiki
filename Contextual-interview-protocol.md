@@ -4,6 +4,14 @@ During the interview, we will ask the informant to conduct relevant tasks, expla
 
 Below is some broad structure for the interview. However, no ordering of these questions is implied - rather, they can be asked when convenient during the course of the discussion.
 
+## Contents
+
+* [Recording](https://github.com/DeepPhe/models/wiki/Contextual-interview-protocol#recording)
+* [Interview Introduction](https://github.com/DeepPhe/models/wiki/Contextual-interview-protocol#interview-introduction)
+* [Task Identification](https://github.com/DeepPhe/models/wiki/Contextual-interview-protocol#task-identification)
+* [Observation](https://github.com/DeepPhe/models/wiki/Contextual-interview-protocol#observation)
+* [Debrief](https://github.com/DeepPhe/models/wiki/Contextual-interview-protocol#debrief)
+
 
 ## Recording
 
