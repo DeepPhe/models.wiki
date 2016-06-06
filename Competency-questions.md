@@ -5,8 +5,8 @@ Validation of the DeepPhe models requires consideration of the types of question
 ### Contents
 * [CLINICALCRITERIA: Patients with certain diagnoses, demographics, or other clinical criteria](https://github.com/DeepPhe/models/wiki/Competency-questions#clinical-criteria-patients-with-certain-diagnoses-demographics-or-other-clinical-criteria)
 * [EVENTREL: Identification of patients with specified relationships between sentinel events](https://github.com/DeepPhe/models/wiki/Competency-questions#eventrel-identification-of-patients-with-specified-relationships-between-sentinel-events)
-* [STRATIFICATION: Comparison of outcomes, treatments, etc. by cohort](STRATIFICATION: Comparison of outcomes, treatments, etc. by cohort)
-* [TRIANGULATION: Cross-source triangulation](TRIANGULATION: Cross-source triangulation)
+* [STRATIFICATION: Comparison of outcomes, treatments, etc. by cohort](https://github.com/DeepPhe/models/wiki/Competency-questions#stratification-comparison-of-outcomes-treatments-etc-by-cohort)
+* [TRIANGULATION: Cross-source triangulation](https://github.com/DeepPhe/models/wiki/Competency-questions#triangulation-cross-source-triangulation)
 * [SCHEMA: Identification of available information](https://github.com/DeepPhe/models/wiki/Competency-questions#schema-identification-of-available-information)
 
 ## CLINICAL CRITERIA: Patients with certain diagnoses, demographics, or other clinical criteria
