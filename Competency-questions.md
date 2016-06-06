@@ -3,13 +3,13 @@
 Validation of the DeepPhe models requires consideration of the types of questions that they might (and might not) be able to answer. Although such efforts are almost by definition limited in their scope and biased in their content, we attempt to list some questions that might be asked by cancer researchers. These questions might be based in our discussions with collaborators, review of the literature, or other sources.
 
 ### Contents
-* []()
-* []()
-* []()
-* []()
-* []()
+* [CLINICALCRITERIA: Patients with certain diagnoses, demographics, or other clinical criteria](https://github.com/DeepPhe/models/wiki/Competency-questions#clinical-criteria-patients-with-certain-diagnoses-demographics-or-other-clinical-criteria)
+* [EVENTREL: Identification of patients with specified relationships between sentinel events](https://github.com/DeepPhe/models/wiki/Competency-questions#eventrel-identification-of-patients-with-specified-relationships-between-sentinel-events)
+* [STRATIFICATION: Comparison of outcomes, treatments, etc. by cohort](STRATIFICATION: Comparison of outcomes, treatments, etc. by cohort)
+* [TRIANGULATION: Cross-source triangulation](TRIANGULATION: Cross-source triangulation)
+* [SCHEMA: Identification of available information](https://github.com/DeepPhe/models/wiki/Competency-questions#schema-identification-of-available-information)
 
-## CLINICALCRITERIA: Patients with certain diagnoses, demographics, or other clinical criteria
+## CLINICAL CRITERIA: Patients with certain diagnoses, demographics, or other clinical criteria
 
 * Patients with certain diagnoses or other clinical criteria. Details of care may be needed for analysis, but temporal relationships between those details are not part of the filter.
 * Possibly includes trends in lab values
