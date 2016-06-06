@@ -51,7 +51,7 @@ For the first sort, let me give you this set of cards which contains data elemen
 * information other investigators often want for their studies, even if you wouldn't necessarily use them
 * information few investigators are likely to want
 
-A few things to note. You will find dates conspicuously absent from this set. We will be collecting timestamps for everything that is extracted, and using those time stamps to calculate values, for exmaple time from diagnosis to metastasis. That's another topic for our next session, so don't worry about that kind of temporal relationship for now.
+A few things to note. You will find dates conspicuously absent from this set. We will be collecting timestamps for everything that is extracted, and using those time stamps to calculate values, for example time from diagnosis to metastasis. That's another topic for our next session, so don't worry about that kind of temporal relationship for now.
 
 Also, you don't need to worry about where the information comes from, how easy it is to get, or how accurate it is. Assume that you can get perfect data very easily and base the card sort only on what you or other investigators might use in your studies.
 
