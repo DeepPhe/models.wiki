@@ -13,4 +13,4 @@ This repository contains information models as developed for the Cancer Deep Phe
 
 # Contact
 
-If you need assistance or if you have further questions about the project, feel free to send e-mail to Guergana.Savova@childrens.harvard.edu or to Rebecca Crowley Jacobson at rebeccaj@pitt.edu.
+If you need assistance or if you have further questions about the project, feel free to e-mail Guergana.Savova@childrens.harvard.edu or to Rebecca Crowley Jacobson at rebeccaj@pitt.edu.
