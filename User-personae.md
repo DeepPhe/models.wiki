@@ -113,7 +113,7 @@ Cancer care has significant implications in terms of costs of care, effectivenes
 ### Current tools and limitations
 * Windows-based enterprise computing
 * Some familiarity with DBMS and data management principles
-* knowledge and use of statistical software (e.g. SAS, SPSS, S+, RapidMiner), but time required to extract and format data is substantial.
+* Knowledge and use of statistical software (e.g. SAS, SPSS, S+, RapidMiner), but time required to extract and format data is substantial.
 * Routine access to PHI clinical text for work, able to interpret clinical text reports, but in-depth review is too error-prone and time-consuming.
 
 
